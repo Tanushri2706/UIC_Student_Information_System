@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BCA Department</title>
+  <link rel="stylesheet" href="uic.css">
+  <script>
+    // Redirect if not logged in
+    if (!localStorage.getItem("loggedInUser")) {
+      alert("⚠️ Please login first to access this page!");
+      window.location.href = "uic_login.html";
+    }
+  </script>
+</head>
+<body>
+
+  <header>
+    <img src="uic logo.jpg" alt="UIC Logo" height="120">
+    <h1>University Institute of Computing</h1>
+    <h2><u>Student Information System</u></h2>
+    <nav>
+      <a href="uic.html">Home</a> |
+      <a href="uic_bca.html">BCA</a> |
+      <a href="uic_mca.html">MCA</a> |
+      <button onclick="logoutUser()" style="background-color:#653e22; color:white; padding:8px 15px; border:none; border-radius:6px; cursor:pointer;">Logout</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <section>
+      <h2><u>BCA - Student List</u></h2>
+      <table border="1" cellpadding="8" cellspacing="0">
+        <caption>Student Name & UID</caption>
+        <thead>
+          <tr>
+            <th>S.No</th>
+            <th>Name</th>
+            <th>UID</th>
+            <th>Profile</th>
+            <th>Academic Record</th>
+          </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Aditya Singh</td>
+                <td>25BCA20101</td>
+                <td><a href="#profile-25BCA20101">View Profile</a></td>
+                <td><a href="#record-25BCA20101">View Academic Record</a></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Arun Kapoor</td>
+                <td>25BCA20102</td>
+                <td><a href="#profile-25BCA20102">View Profile</a></td>
+                <td><a href="#record-25BCA20102">View Academic Record</a></td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Rahul Nair</td>
+                <td>25BCA20103</td>
+                <td><a href="#profile-25BCA20103">View Profile</a></td>
+                <td><a href="#record-25BCA20103">View Academic Record</a></td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Kavya Sharma</td>
+                <td>25BCA20104</td>
+                <td><a href="#profile-25BCA20104">View Profile</a></td>
+                <td><a href="#record-25BCA20104">View Academic Record</a></td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>Vikram Yadav</td>
+                <td>25BCA20105</td>
+                <td><a href="#profile-25BCA20105">View Profile</a></td>
+                <td><a href="#record-25BCA20105">View Academic Record</a></td>
+            </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2><u>BCA - Student Profiles</u></h2>
+
+      <article id="profile-25BCA20101">
+        <h3>1. Aditya Singh</h3>
+        <p><b>UID:</b> 25BCA20101</p>
+        <img src="photo1.jpg" alt="Aditya Singh" height="200">
+        <p><b>Course:</b> BCA | <b>Semester:</b> 3rd</p>
+        <p><b>Email:</b> 25BCA20101@cuchd.in | <b>Contact:</b> +91 9876500001</p>
+
+        <h4 id="record-25BCA20101">Academic Record</h4>
+        <table border="1" cellpadding="8" cellspacing="0">
+          <tr><th>Subject</th><th>Max Marks</th><th>Obtained</th><th>Grade</th></tr>
+          <tr><td>Programming in C</td><td>100</td><td>85</td><td>A</td></tr>
+          <tr><td>Data Structures</td><td>100</td><td>90</td><td>A+</td></tr>
+          <tr><td>Computer Fundamentals</td><td>100</td><td>80</td><td>A</td></tr>
+          <tr><td>Mathematics</td><td>100</td><td>88</td><td>A</td></tr>
+          <tr><td>Database Management</td><td>100</td><td>92</td><td>A+</td></tr>
+        </table>
+        <p><b>Result:</b> <span>PASS</span></p>
+        <p><b>Percentage:</b> 87.0%</p>
+      </article>
+
+      <article id="profile-25BCA20102">
+        <h3>2. Arun Kapoor</h3>
+        <p><b>UID:</b> 25BCA20102</p>
+        <img src="photo2.webp" alt="Arun Kapoor" height="200">
+        <p><b>Course:</b> BCA | <b>Semester:</b> 3rd</p>
+        <p><b>Email:</b> 25BCA20102@cuchd.in | <b>Contact:</b> +91 9876500002</p>
+
+        <h4 id="record-25BCA20102">Academic Record</h4>
+        <table border="1" cellpadding="8" cellspacing="0">
+          <tr><th>Subject</th><th>Max Marks</th><th>Obtained</th><th>Grade</th></tr>
+          <tr><td>Programming in C</td><td>100</td><td>70</td><td>B+</td></tr>
+          <tr><td>Data Structures</td><td>100</td><td>75</td><td>B+</td></tr>
+          <tr><td>Computer Fundamentals</td><td>100</td><td>68</td><td>B</td></tr>
+          <tr><td>Mathematics</td><td>100</td><td>72</td><td>B+</td></tr>
+          <tr><td>Database Management</td><td>100</td><td>80</td><td>A</td></tr>
+        </table>
+        <p><b>Result:</b> <span>PASS</span></p>
+        <p><b>Percentage:</b> 73.0%</p>
+      </article>
+
+      <article id="profile-25BCA20103">
+        <h3>3. Rahul Nair</h3>
+        <p><b>UID:</b> 25BCA20103</p>
+        <img src="photo3.avif" alt="Rahul Nair" height="200">
+        <p><b>Course:</b> BCA | <b>Semester:</b> 3rd</p>
+        <p><b>Email:</b> 25BCA20103@cuchd.in | <b>Contact:</b> +91 9876500003</p>
+
+        <h4 id="record-25BCA20103">Academic Record</h4>
+        <table border="1" cellpadding="8" cellspacing="0">
+          <tr><th>Subject</th><th>Max Marks</th><th>Obtained</th><th>Grade</th></tr>
+          <tr><td>Programming in C</td><td>100</td><td>65</td><td>B</td></tr>
+          <tr><td>Data Structures</td><td>100</td><td>60</td><td>C+</td></tr>
+          <tr><td>Computer Fundamentals</td><td>100</td><td>72</td><td>B+</td></tr>
+          <tr><td>Mathematics</td><td>100</td><td>68</td><td>B</td></tr>
+          <tr><td>Database Management</td><td>100</td><td>75</td><td>B+</td></tr>
+        </table>
+        <p><b>Result:</b> <span>PASS</span></p>
+        <p><b>Percentage:</b> 68.0%</p>
+      </article>
+
+      <article id="profile-25BCA20104">
+        <h3>4. Kavya Sharma</h3>
+        <p><b>UID:</b> 25BCA20104</p>
+        <img src="photo4.jpg" alt="Kavya Sharma" height="200">
+        <p><b>Course:</b> BCA | <b>Semester:</b> 3rd</p>
+        <p><b>Email:</b> 25BCA20104@cuchd.in | <b>Contact:</b> +91 9876500004</p>
+
+        <h4 id="record-25BCA20104">Academic Record</h4>
+        <table border="1" cellpadding="8" cellspacing="0">
+          <tr><th>Subject</th><th>Max Marks</th><th>Obtained</th><th>Grade</th></tr>
+          <tr><td>Programming in C</td><td>100</td><td>92</td><td>A+</td></tr>
+          <tr><td>Data Structures</td><td>100</td><td>95</td><td>A+</td></tr>
+          <tr><td>Computer Fundamentals</td><td>100</td><td>89</td><td>A</td></tr>
+          <tr><td>Mathematics</td><td>100</td><td>94</td><td>A+</td></tr>
+          <tr><td>Database Management</td><td>100</td><td>90</td><td>A+</td></tr>
+        </table>
+        <p><b>Result:</b> <span>PASS</span></p>
+        <p><b>Percentage:</b> 92.0%</p>
+      </article>
+
+      <article id="profile-25BCA20105">
+        <h3>5. Vikram Yadav</h3>
+        <p><b>UID:</b> 25BCA20105</p>
+        <img src="photo5.png" alt="Vikram Yadav" height="200">
+        <p><b>Course:</b> BCA | <b>Semester:</b> 3rd</p>
+        <p><b>Email:</b> 25BCA20105@cuchd.in | <b>Contact:</b> +91 9876500005</p>
+
+        <h4 id="record-25BCA20105">Academic Record</h4>
+        <table border="1" cellpadding="8" cellspacing="0">
+          <tr><th>Subject</th><th>Max Marks</th><th>Obtained</th><th>Grade</th></tr>
+          <tr><td>Programming in C</td><td>100</td><td>78</td><td>A</td></tr>
+          <tr><td>Data Structures</td><td>100</td><td>82</td><td>A</td></tr>
+          <tr><td>Computer Fundamentals</td><td>100</td><td>80</td><td>A</td></tr>
+          <tr><td>Mathematics</td><td>100</td><td>76</td><td>B+</td></tr>
+          <tr><td>Database Management</td><td>100</td><td>85</td><td>A</td></tr>
+        </table>
+        <p><b>Result:</b> <span>PASS</span></p>
+        <p><b>Percentage:</b> 80.2%</p>
+      </article>
+
+    </section>
+  </main>
+  <footer>
+    <p>© 2025 University Institute of Computing (UIC). All Rights Reserved.</p>
+    <p> Address: UIC Campus, City Road, Kharar, India</p>
+    <p>
+      🔗 Follow us on 
+      <a href="#">Instagram</a> | 
+      <a href="#">LinkedIn</a> | 
+      <a href="#">Twitter</a>
+    </p>
+  </footer>
+  <script>
+    // Logout function
+    function logoutUser() {
+      localStorage.removeItem("loggedInUser");
+      alert("You have been logged out.");
+      window.location.href = "uic_login.html";
+    }
+  </script>
+</body>
+</html>
